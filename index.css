@@ -1,0 +1,392 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    width: 100%;
+    height: 3000px;
+    background-color: #151515;
+
+    overflow: auto;
+    padding: 1rem;
+}
+
+header {
+    width: 1275px;
+    display: flex;
+     margin: 0 0 0 50px;
+}
+
+.pics {
+    width: 80%;
+    height: 618px;
+margin-left: -150px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.hero-section {
+    position: absolute;
+    width: 706px;
+    height: 303px;
+   margin-top: 198px;   
+   margin-left: 350px;
+    opacity: 1;
+    transform: rotate(0deg);
+    background-color: transparent;
+    color: white;
+    font-family: Space Grotesk;
+
+}
+
+.intro-title {
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.underline {
+    position: relative;
+    display: inline-block;
+}
+
+.underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 100%;
+    height: 4px;
+    background-color: #4EF1C4;
+    border-radius: 2px;
+}
+
+.intro-description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    margin-left: 10px;
+    max-width: 430px;
+}
+
+.contact-link p {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: relative;
+    display: inline-block;
+}
+
+.contact-link p::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background-color: #4EF1C4;
+    border-radius: 2px;
+}
+
+
+.Oval {
+    width: 100px;
+    height: 100px;
+    margin-top: 320px;
+    margin-left: 550px;
+
+    opacity: 1;
+    border-width: 1px;
+
+}
+
+
+
+
+
+
+
+
+.skills-wrapper {
+    position: absolute;
+    width: 1110px;
+    height: 327px;
+    top: 650px;
+    left: 165px;
+    opacity: 1;
+    transform: rotate(0deg);
+    font-family: 'Space Grotesk', sans-serif;
+    color: white;
+}
+
+.top-line {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0));
+    margin-bottom: 40px;
+   margin-left: -125px;
+}
+
+
+
+.skills-layout {
+    position: absolute;
+    width: 1110px;
+    height: 327px;
+    /* top: 824px;
+  left: 165px; */
+    margin-top: -10px;
+    margin-left: -20px;
+    opacity: 1;
+    transform: rotate(0deg);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 40px 30px;
+    font-family: 'Space Grotesk';
+    background-color: transparent;
+    color: white;
+}
+
+.skill h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    letter-spacing: -1px;
+}
+
+.skill p {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    line-height: 24px;
+}
+
+
+.image {
+    width: 530px;
+    height: 129px;
+    margin-top: 200px;
+    margin-left: 700px;
+    transform: rotate(180deg);
+
+    opacity: 0.25;
+    border-width: 1px;
+
+}
+
+.contact-links {
+   margin-left: 500px;
+   margin-top: 40px;
+   margin-bottom: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: relative;
+    display: inline-block;
+
+}
+
+
+
+
+.projects-section {
+    width: 1100px;
+    height: 1767px;
+    padding: 450px 60px;
+    display: flex;
+    flex-wrap: wrap;
+     /* margin: 0 0 0 50px; */
+     margin-left: 28px;
+    /* background-color: #000; */
+    color: #fff;
+    font-family: 'Segoe UI', Space Grotesk;
+}
+
+.section-title {
+    width: 334px;
+    height: 88px;
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+
+.projects-grid {
+    display: grid;
+     grid-template-columns: repeat(3, 1fr);
+    /* display: flex;
+  flex-wrap: wrap; */
+    /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */
+    gap: 25px;
+}
+
+.project-card {
+    font-family: Space Grotesk;
+    background-color: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-image {
+    width: 540px;
+    height: 400px;
+    background-color: #111;
+    background-size: cover;
+    background-position: center;
+}
+
+.project-info {
+    padding: 30px;
+}
+
+.project-info h3 {
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.project-info p {
+    font-size: 14px;
+    color: #aaa;
+    margin: 0;
+}
+
+
+.contact-section {
+    width: 1115px;
+    height: 675px;
+  background-color:#242424;
+  color: #fff;
+  margin-left: -12px;
+  padding: 80px 40px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.contact-left {
+    font-family: Space Grotesk;
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-left h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.contact-left p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.contact-right {
+    font-family: Space Grotesk;
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form {
+    font-family: Space Grotesk;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #dfdfdf;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #555;
+  padding: 10px 5px;
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-bottom: 1px solid #00ffae;
+}
+
+.send-button {
+  background: none;
+  border: none;
+  margin-left: 350px;
+  color: #fff;
+  font-size: 16px;
+  text-transform: uppercase;
+  position: relative;
+  /* cursor: pointer; */
+  align-self: flex-start;
+}
+
+.send-button::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #00ffae;
+  margin-top: 5px;
+}
+
+.contact-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #333;
+  padding-top: 30px;
+}
+
+.footer-name {
+    font-family:  Space Grotesk;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.social-icons a {
+  margin-left: 20px;
+  color: #fff;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.social-icons1 a{
+margin-left: 15px;
+    color: #fff;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+
+
+/* MALEK MESBAH */
+
+
